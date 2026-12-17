@@ -43,9 +43,29 @@ body {
     padding: 0 20px;
 }
 
+#cat-website {
+    scroll-margin: 72px;
+}
+
+#cat-banner,
+#cat-retouch,
+#cat-database {
+    scroll-margin: 90px;
+}
+
 @media (min-width: 768px) {
     .container {
         padding: 0 40px;
+    }
+
+    #cat-website {
+        scroll-margin: 120px;
+    }
+
+    #cat-banner,
+    #cat-retouch,
+    #cat-database {
+        scroll-margin: 120px;
     }
 }
 
@@ -478,14 +498,14 @@ body {
     object-fit: contain;
 }
 
-/* スライド2：敵キノコの左側余白でその場ランニングする盛男（%配置） */
+/* スライド2：敵キノコの左側余白でその場ランニングするmorio（%配置） */
 .hero__morio {
     position: absolute;
     aspect-ratio: 144 / 200;
     background-size: contain;
     background-position: center bottom;
     background-repeat: no-repeat;
-    background-image: url("../images/盛男_run1.svg");
+    background-image: url("../images/morio_run1.svg");
     animation: morioRunSwitch 0.28s steps(1) infinite;
 }
 
@@ -503,14 +523,14 @@ body {
 
 @keyframes morioRunSwitch {
     0% {
-        background-image: url("../images/盛男_run1.svg");
+        background-image: url("../images/morio_run1.svg");
     }
     50% {
-        background-image: url("../images/盛男_run2.svg");
+        background-image: url("../images/morio_run2.svg");
     }
 }
 
-/* スライド3：上から落下しながら90度ずつ回転するブロック（%配置） */
+/* スライド3：上から落下しながら90度ずつ回転するblock（%配置） */
 .hero__block {
     position: absolute;
     aspect-ratio: 128.45 / 83.24;
@@ -1405,7 +1425,7 @@ body {
    11. SKILLページ：3つの柱＆RPGステータスウィンドウ
    ========================================================================== */
 .skill-section {
-    scroll-margin-top: 90px;
+    scroll-margin-top: 20px;
 }
 
 /* 3つの柱カード（スマホ：1グリッド、PC：3グリッド） */
@@ -1614,8 +1634,8 @@ body {
    12. CAREERセクション：縦軸タイムライン
    ========================================================================== */
 .career-section {
-    padding-top: 20px;
-    scroll-margin-top: 90px;
+    padding-top: 72px;
+    scroll-margin-top: 20px;
 }
 
 .timeline {
@@ -1713,6 +1733,12 @@ body {
 @media (min-width: 768px) {
     .timeline__title {
         font-size: 19px;
+    }
+
+    .skill-section,
+    .career-section {
+        padding-top: 110px; /* PC版も .section と同じ余白に揃える */
+        scroll-margin-top: 20px; /* PC版：ヘッダー高さ 110px + 余白 20px */
     }
 }
 

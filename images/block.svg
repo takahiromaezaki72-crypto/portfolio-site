@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128.45 83.24">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #d61a26;
+      }
+    </style>
+  </defs>
+  <g id="hero-pc3">
+    <g>
+      <rect class="cls-1" x="45.23" y=".02" width="37.88" height="37.9"/>
+      <rect class="cls-1" y=".01" width="37.84" height="37.91"/>
+      <rect class="cls-1" x="90.5" y="0" width="37.94" height="37.94"/>
+      <rect class="cls-1" x="45.26" y="45.22" width="37.84" height="38"/>
+    </g>
+  </g>
+</svg>
