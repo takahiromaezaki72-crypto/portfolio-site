@@ -25,14 +25,14 @@
         <!-- メインスタイルシート -->
         <link rel="stylesheet" href="css/style.css" />
     </head>
-    <body>
+    <body id="top">
         <!-- =====================================================================
        HEADER（ヘッダー）
        ===================================================================== -->
-        <header class="header" id="top">
+        <header class="header">
             <div class="header__inner">
                 <!-- 左側：ロゴ＋名前 -->
-                <a href="#" class="header__brand">
+                <a href="#top" class="header__brand">
                     <img
                         src="images/logo.png"
                         alt="Takahiro Maezaki ロゴ"
@@ -68,7 +68,7 @@
                 <nav class="nav" id="js-nav" aria-label="メインナビゲーション">
                     <ul class="nav__list">
                         <li class="nav__item">
-                            <a href="#" class="nav__link">TOP</a>
+                            <a href="#top" class="nav__link">TOP</a>
                         </li>
                         <li class="nav__item">
                             <a href="#about" class="nav__link">ABOUT</a>
@@ -442,15 +442,24 @@
                         </h3>
                         <div class="works-grid works-grid--2col">
                             <article class="work-card">
-                                <a href="#" class="work-card__link">
+                                <a
+                                    href="work-ajiwai.html"
+                                    class="work-card__link"
+                                >
                                     <div class="work-card__thumb">
-                                        <span class="work-card__no-image"
-                                            >NO IMAGE</span
-                                        >
+                                        <img
+                                            class="ajiwai"
+                                            src="images/mockup_set_ajiwai.svg"
+                                            alt="ajiwai"
+                                        />
+
+                                        <!-- <span class="work-card__no-image">NO IMAGE</span> -->
                                     </div>
                                     <span class="work-card__tag">WEB SITE</span>
+                                    <span class="work-card__tag">学校課題</span>
+                                    <span class="work-card__tag">架空</span>
                                     <h4 class="work-card__title">
-                                        制作実績タイトル 01（Webサイト）
+                                        喫茶店のサイト
                                     </h4>
                                 </a>
                             </article>
@@ -584,29 +593,43 @@
                         </h3>
                         <div class="works-grid works-grid--2col">
                             <article class="work-card">
-                                <a href="#" class="work-card__link">
+                                <a
+                                    href="https://docs.google.com/spreadsheets/d/1DLiQc3Dv2lyqqmkOy2VeeWLNEX_k2PynswhBxpWQ0ZA/edit"
+                                    class="work-card__link"
+                                >
                                     <div class="work-card__thumb">
-                                        <span class="work-card__no-image"
-                                            >NO IMAGE</span
-                                        >
+                                        <img
+                                            src="images/database1.svg"
+                                            alt="database1"
+                                        />
+                                        <!-- <span class="work-card__no-image">NO IMAGE</span> -->
                                     </div>
                                     <span class="work-card__tag">DATABASE</span>
+                                    <span class="work-card__tag">自主製作</span>
+                                    <span class="work-card__tag">架空</span>
                                     <h4 class="work-card__title">
-                                        データベース構築実績 01
+                                        森林環境譲与税のデータベース
                                     </h4>
                                 </a>
                             </article>
 
                             <article class="work-card">
-                                <a href="#" class="work-card__link">
+                                <a
+                                    href="https://docs.google.com/spreadsheets/d/1hSSSN4IYozsYKHbs3Y9qP8d5Lo95Nb9NR7pO1S1vf4Q/edit"
+                                    class="work-card__link"
+                                >
                                     <div class="work-card__thumb">
-                                        <span class="work-card__no-image"
-                                            >NO IMAGE</span
-                                        >
+                                        <img
+                                            src="images/database2.svg"
+                                            alt="database2"
+                                        />
+                                        <!-- <span class="work-card__no-image">NO IMAGE</span> -->
                                     </div>
                                     <span class="work-card__tag">DATABASE</span>
+                                    <span class="work-card__tag">自主製作</span>
+                                    <span class="work-card__tag">架空</span>
                                     <h4 class="work-card__title">
-                                        データベース構築実績 02
+                                        同業他社20社のデータベース
                                     </h4>
                                 </a>
                             </article>
@@ -623,7 +646,7 @@
             <div class="footer__inner">
                 <div class="footer__top">
                     <!-- 左側：ロゴ＋名前 -->
-                    <a href="#" class="footer__brand">
+                    <a href="#top" class="footer__brand">
                         <div class="footer__logo-box">
                             <img
                                 src="images/logo.png"
@@ -641,7 +664,7 @@
                     <div class="footer__nav-group">
                         <ul class="footer__nav">
                             <li>
-                                <a href="#" class="footer__link">TOP</a>
+                                <a href="#top" class="footer__link">TOP</a>
                             </li>
                             <li>
                                 <a href="#about" class="footer__link">ABOUT</a>
@@ -657,7 +680,9 @@
                         </ul>
 
                         <div class="footer__actions">
-                            <a href="contact.html" class="footer__cta"
+                            <a
+                                href="mailto:takahiromaezaki72@gmail.com"
+                                class="footer__cta"
                                 >CONTACT</a
                             >
                             <div class="footer__sns">

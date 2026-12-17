@@ -1016,7 +1016,17 @@ body {
     gap: 36px;
 }
 
+.work-card__thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 /* PC版：2グリッド（WEB SITE / DATABASE） */
+.ajiwai{
+    object-position: top;
+}
+
 @media (min-width: 768px) {
     .works-grid--2col {
         grid-template-columns: repeat(2, 1fr);
@@ -1027,6 +1037,12 @@ body {
     .works-grid--3col {
         grid-template-columns: repeat(3, 1fr);
         gap: 32px;
+    }
+
+    .work-card__thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
     }
 }
 

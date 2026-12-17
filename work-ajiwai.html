@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>味わい喫茶 Webサイト｜Takahiro Maezaki PORTFOLIO</title>
+        <meta
+            name="description"
+            content="学校課題で制作した架空の喫茶店「味わい喫茶」のWebサイト実績詳細ページです。"
+        />
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/work-detail.css" />
+    </head>
+    <body>
+        <!-- ヘッダー（他ページと共通） -->
+        <header class="header" id="top">
+            <div class="header__inner">
+                <!-- 左側：ロゴ＋名前 -->
+                <a href="index.html" class="header__brand">
+                    <img
+                        src="images/logo.png"
+                        alt="Takahiro Maezaki ロゴ"
+                        class="header__logo"
+                    />
+                    <div class="header__title-group">
+                        <span class="header__name">Takahiro Maezaki</span>
+                        <span class="header__accent-bar" aria-hidden="true">
+                            <i class="bar-terracotta"></i>
+                            <i class="bar-amber"></i>
+                            <i class="bar-olive"></i>
+                        </span>
+                        <span class="header__sub">PORTFOLIO</span>
+                    </div>
+                </a>
+
+                <!-- モバイル用：ハンバーガーメニューボタン（PCでは非表示） -->
+                <button
+                    type="button"
+                    class="hamburger"
+                    id="js-hamburger"
+                    aria-label="メニューを開く"
+                    aria-expanded="false"
+                    aria-controls="js-nav"
+                >
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__label">MENU</span>
+                </button>
+
+                <!-- 右側：ナビゲーション＆SNSアイコン -->
+                <nav class="nav" id="js-nav" aria-label="メインナビゲーション">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="index.html" class="nav__link">TOP</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="index.html#about" class="nav__link"
+                                >ABOUT</a
+                            >
+                        </li>
+                        <li class="nav__item">
+                            <a href="index.html#works" class="nav__link"
+                                >WORKS</a
+                            >
+                        </li>
+                        <li class="nav__item">
+                            <a href="skill.html" class="nav__link">SKILL</a>
+                        </li>
+                        <li class="nav__item">
+                            <a
+                                href="mailto:takahiromaezaki72@gmail.com"
+                                class="nav__cta"
+                                >CONTACT</a
+                            >
+                        </li>
+                    </ul>
+
+                    <span class="nav__divider" aria-hidden="true"></span>
+
+                    <!-- SNS・外部リンク -->
+                    <div class="nav__sns">
+                        <a
+                            href="https://www.instagram.com/a_a_j_8?fqnt=MXFnZXp6emFoOHE2Zg%3D%3D&amp;utm_source=qr"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--ig"
+                            aria-label="Instagram"
+                        >
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M2 0h8v1h1v1h1v8h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1V0zm0 1v1H1v8h1v1h8v-1h1V2h-1V1H2zm2 2h4v1h1v4H8v1H4V8H3V4h1V3zm1 1v4h2V4H5zm4-2h1v1H9V2z"
+                                />
+                            </svg>
+                            <span class="sns-label">Instagram</span></a
+                        >
+                        <a
+                            href="https://x.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--x"
+                            aria-label="X（旧Twitter）"
+                        >
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M0 0h3v1h1v1h1v1h1v1h1V3h1V2h1V1h1V0h2v1h-1v1h-1v1H9v1H8v1H7v2h1v1h1v1h1v1h1v1h1v1H9v-1H8v-1H7V9H6V8H5v1H4v1H3v1H2v1H0v-1h1v-1h1V9h1V8h1V7h1V5H4V4H3V3H2V2H1V1H0V0z"
+                                />
+                            </svg>
+                            <span class="sns-label">X</span></a
+                        >
+                        <a
+                            href="https://crowdworks.jp/public/employees/5871352?ref=login_header"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--cw"
+                            aria-label="CrowdWorks"
+                        >
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M1 3h3v1H2v4h2v1H1V3zm5 0h1v4h1V5h1v2h1V3h1v6H9V8H8v1H6V3z"
+                                />
+                            </svg>
+                            <span class="sns-label"
+                                >クラウド<br />ワークス</span
+                            ></a
+                        >
+                        <a
+                            href="https://www.lancers.jp/profile/takahiromaezaki"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--lancers"
+                            aria-label="Lancers"
+                        >
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M2 2h2v6h5v2H2V2zm6 1h2v1H9v1H8V3zm1 2h2v1h-1v1H9V5z"
+                                />
+                            </svg>
+                            <span class="sns-label lancers">ランサーズ</span></a
+                        >
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main class="work-detail-main">
+            <!-- パンくずリスト -->
+            <nav class="work-breadcrumb container" aria-label="パンくずリスト">
+                <a href="index.html">TOP</a>
+                <span class="work-breadcrumb__sep" aria-hidden="true"
+                    >&gt;</span
+                >
+                <a href="index.html#works">WORKS</a>
+                <span class="work-breadcrumb__sep" aria-hidden="true"
+                    >&gt;</span
+                >
+                <span aria-current="page">喫茶店のサイト「味わい喫茶」</span>
+            </nav>
+
+            <section class="section work-detail-section">
+                <div class="container">
+                    <!-- タイトル・タグ -->
+                    <div class="work-detail__head">
+                        <div class="work-detail__tags">
+                            <span class="work-card__tag">WEB SITE</span>
+                            <span class="work-card__tag">学校課題</span>
+                            <span class="work-card__tag">架空</span>
+                        </div>
+                        <h1 class="work-detail__title">
+                            喫茶店のサイト「味わい喫茶」
+                        </h1>
+                        <p class="work-detail__lead">
+                            創業50周年を迎える昭和レトロな喫茶店をコンセプトに、Webサイトの企画・デザイン・コーディングまで一貫して制作しました。
+                        </p>
+                    </div>
+
+                    <!-- メインビジュアル（モックアップ） -->
+                    <div class="work-detail__hero">
+                        <img
+                            src="images/mockup_set_ajiwai.svg"
+                            alt="味わい喫茶 PC・スマートフォン表示モックアップ"
+                            class="work-detail__hero-img"
+                        />
+                        <div class="work-detail__site-link-wrap">
+                            <a
+                                href="https://takahiromaezaki72-crypto.github.io/ajiwai/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="work-detail__btn"
+                            >
+                                実際のサイトを見る（外部リンク） ↗
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 制作概要ウィンドウ（RPGステータスウィンドウ調） -->
+                    <div class="skill-window work-detail__window">
+                        <div class="skill-window__header">
+                            <span
+                                class="skill-window__dot skill-window__dot--terracotta"
+                                aria-hidden="true"
+                            ></span>
+                            <h2 class="skill-window__title">
+                                制作データ / OVERVIEW
+                            </h2>
+                        </div>
+                        <div class="skill-window__body">
+                            <dl class="work-spec-list">
+                                <div class="work-spec-list__row">
+                                    <dt>担当範囲</dt>
+                                    <dd>
+                                        企画 / ワイヤーフレーム / デザイン /
+                                        HTML・CSS・JavaScriptコーディング /
+                                        レスポンシブ対応
+                                    </dd>
+                                </div>
+                                <div class="work-spec-list__row">
+                                    <dt>制作期間</dt>
+                                    <dd>
+                                        約2週間（デザイン：4日 /
+                                        コーディング：10日）
+                                    </dd>
+                                </div>
+                                <div class="work-spec-list__row">
+                                    <dt>使用ツール・言語</dt>
+                                    <dd>
+                                        HTML5 / CSS3 / JavaScript (jQuery /
+                                        Slick) / Adobe Illustrator / Adobe
+                                        Photoshop / VS Code
+                                    </dd>
+                                </div>
+                                <div class="work-spec-list__row">
+                                    <dt>ターゲット</dt>
+                                    <dd>
+                                        昭和レトロな雰囲気や昔ながらの喫茶メニューを楽しみたい20〜50代の観光客・地元の方
+                                    </dd>
+                                </div>
+                                <div class="work-spec-list__row">
+                                    <dt>カラー設計</dt>
+                                    <dd>
+                                        <span class="color-swatches">
+                                            <span class="color-swatch">
+                                                <i
+                                                    style="
+                                                        background-color: #f3eddf;
+                                                    "
+                                                ></i
+                                                >#f3eddf
+                                            </span>
+                                            <span class="color-swatch">
+                                                <i
+                                                    style="
+                                                        background-color: #1e3a2f;
+                                                    "
+                                                ></i
+                                                >#1e3a2f
+                                            </span>
+                                            <span class="color-swatch">
+                                                <i
+                                                    style="
+                                                        background-color: #d49b4b;
+                                                    "
+                                                ></i
+                                                >#d49b4b
+                                            </span>
+                                            <span class="color-swatch">
+                                                <i
+                                                    style="
+                                                        background-color: #c84c32;
+                                                    "
+                                                ></i
+                                                >#c84c32
+                                            </span>
+                                        </span>
+                                    </dd>
+                                </div>
+                                <div class="work-spec-list__row">
+                                    <dt>サイトURL</dt>
+                                    <dd>
+                                        <a
+                                            href="https://takahiromaezaki72-crypto.github.io/ajiwai/"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="work-spec-list__link"
+                                            >https://takahiromaezaki72-crypto.github.io/ajiwai/</a
+                                        >
+                                    </dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </div>
+
+                    <!-- 制作ポイント・工夫点 -->
+                    <div class="skill-window work-detail__window">
+                        <div class="skill-window__header">
+                            <span
+                                class="skill-window__dot skill-window__dot--amber"
+                                aria-hidden="true"
+                            ></span>
+                            <h2 class="skill-window__title">
+                                制作ポイント / DESIGN &amp; CODING
+                            </h2>
+                        </div>
+                        <div class="skill-window__body">
+                            <div class="work-points">
+                                <div class="work-point">
+                                    <h3 class="work-point__title">
+                                        01. 昭和レトロな世界観の表現
+                                    </h3>
+                                    <p class="work-point__text">
+                                        背景には和紙の折り目をイメージした淡いクリーム色（#f3eddf）を採用し、深緑（#1e3a2f）と真鍮風のゴールド（#d49b4b）、朱赤（#c84c32）を組み合わせることで、落ち着いた純喫茶らしい懐かしさを演出しました。
+                                    </p>
+                                </div>
+                                <div class="work-point">
+                                    <h3 class="work-point__title">
+                                        02. レスポンシブ＆動きのあるUI
+                                    </h3>
+                                    <p class="work-point__text">
+                                        PC版ではSlickスライダーによる3枚のヒーロー背景切り替えを実装し、MenuセクションはPC4列・スマホ2列のグリッドに最適化。スクロール連動で見出しの下線が伸びる演出や、丸型のハンバーガーメニューも組み込みました。
+                                    </p>
+                                </div>
+                                <div class="work-point">
+                                    <h3 class="work-point__title">
+                                        03. 見やすさと視認性への配慮
+                                    </h3>
+                                    <p class="work-point__text">
+                                        ヒーロー上のキャッチコピーには朱赤のネオン風シャドウを重ねて写真上での可読性を高め、メニュー表は写真（丸型くり抜き）と品目・価格を交互に配置することで、楽しく眺めて選べるレイアウトに仕上げています。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- デザインカンプ（PC・SP並列表示） -->
+                    <div class="skill-window work-detail__window">
+                        <div class="skill-window__header">
+                            <span
+                                class="skill-window__dot skill-window__dot--olive"
+                                aria-hidden="true"
+                            ></span>
+                            <h2 class="skill-window__title">
+                                デザインカンプ / DESIGN COMP
+                            </h2>
+                        </div>
+                        <div class="skill-window__body">
+                            <p class="work-comp__note">
+                                ※
+                                実際のWebサイト構成をもとに書き出したPC版・スマートフォン版のデザインカンプです（枠内は上下にスクロールしてご覧いただけます）。
+                            </p>
+                            <div class="work-comp-grid">
+                                <figure
+                                    class="work-comp-card work-comp-card--pc"
+                                >
+                                    <figcaption class="work-comp-card__label">
+                                        PC版（1440px）
+                                    </figcaption>
+                                    <div class="work-comp-card__frame">
+                                        <img
+                                            src="images/ajiwai_design_comp_pc.svg"
+                                            alt="味わい喫茶 PC版デザインカンプ"
+                                            loading="lazy"
+                                        />
+                                    </div>
+                                </figure>
+                                <figure
+                                    class="work-comp-card work-comp-card--sp"
+                                >
+                                    <figcaption class="work-comp-card__label">
+                                        SP版（390px）
+                                    </figcaption>
+                                    <div class="work-comp-card__frame">
+                                        <img
+                                            src="images/ajiwai_design_comp_sp.svg"
+                                            alt="味わい喫茶 スマートフォン版デザインカンプ"
+                                            loading="lazy"
+                                        />
+                                    </div>
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 戻るボタン -->
+                    <div class="work-detail__back">
+                        <a
+                            href="index.html#works"
+                            class="work-detail__back-btn"
+                        >
+                            &lt; WORKS一覧へ戻る
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- フッター（他ページと共通） -->
+        <footer class="footer">
+            <div class="footer__inner">
+                <div class="footer__top">
+                    <a href="index.html" class="footer__brand">
+                        <div class="footer__logo-box">
+                            <img
+                                src="images/logo.png"
+                                alt="Takahiro Maezaki ロゴ"
+                                class="footer__logo"
+                            />
+                        </div>
+                        <div class="footer__title-group">
+                            <span class="footer__name">Takahiro Maezaki</span>
+                            <span class="footer__sub">PORTFOLIO</span>
+                        </div>
+                    </a>
+
+                    <div class="footer__nav-group">
+                        <ul class="footer__nav">
+                            <li>
+                                <a href="index.html" class="footer__link"
+                                    >TOP</a
+                                >
+                            </li>
+                            <li>
+                                <a href="index.html#about" class="footer__link"
+                                    >ABOUT</a
+                                >
+                            </li>
+                            <li>
+                                <a href="index.html#works" class="footer__link"
+                                    >WORKS</a
+                                >
+                            </li>
+                            <li>
+                                <a href="skill.html" class="footer__link"
+                                    >SKILL</a
+                                >
+                            </li>
+                        </ul>
+
+                        <div class="footer__actions">
+                            <a
+                                href="mailto:takahiromaezaki72@gmail.com"
+                                class="footer__cta"
+                                >CONTACT</a
+                            >
+                            <div class="footer__sns">
+                                <a
+                                    href="https://www.instagram.com/a_a_j_8?fqnt=MXFnZXp6emFoOHE2Zg%3D%3D&amp;utm_source=qr"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn"
+                                    aria-label="Instagram"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M2 0h8v1h1v1h1v8h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1V0zm0 1v1H1v8h1v1h8v-1h1V2h-1V1H2zm2 2h4v1h1v4H8v1H4V8H3V4h1V3zm1 1v4h2V4H5zm4-2h1v1H9V2z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label">Instagram</span></a
+                                >
+                                <a
+                                    href="https://x.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn"
+                                    aria-label="X（旧Twitter）"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M0 0h3v1h1v1h1v1h1v1h1V3h1V2h1V1h1V0h2v1h-1v1h-1v1H9v1H8v1H7v2h1v1h1v1h1v1h1v1h1v1H9v-1H8v-1H7V9H6V8H5v1H4v1H3v1H2v1H0v-1h1v-1h1V9h1V8h1V7h1V5H4V4H3V3H2V2H1V1H0V0z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label">X</span></a
+                                >
+                                <a
+                                    href="https://crowdworks.jp/public/employees/5871352?ref=login_header"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn footer__sns-btn--cw"
+                                    aria-label="CrowdWorks"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M1 3h3v1H2v4h2v1H1V3zm5 0h1v4h1V5h1v2h1V3h1v6H9V8H8v1H6V3z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label"
+                                        >クラウド<br />ワークス</span
+                                    ></a
+                                >
+                                <a
+                                    href="https://www.lancers.jp/profile/takahiromaezaki"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn footer__sns-btn--lancers"
+                                    aria-label="Lancers"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M2 2h2v6h5v2H2V2zm6 1h2v1H9v1H8V3zm1 2h2v1h-1v1H9V5z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label lancers"
+                                        >ランサーズ</span
+                                    ></a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer__bottom">
+                    <p class="footer__copy">&copy;2026 Takahiro Maezaki</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/main.js" defer></script>
+    </body>
+</html>
