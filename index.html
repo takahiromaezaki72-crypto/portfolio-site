@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Takahiro Maezaki | PORTFOLIO</title>
+        <meta
+            name="description"
+            content="前崎 貴弘（Takahiro Maezaki）のポートフォリオサイトです。Webサイト・バナー・レタッチ・データベース制作実績を掲載しています。"
+        />
+
+        <!-- ファビコン設定 -->
+        <link rel="icon" href="images/logo.png" />
+
+        <!-- Google Fonts：レトロゲーム風ドットフォント「DotGothic16」と読みやすい「Noto Sans JP」 -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- リセットCSS（ブラウザごとの初期余白をリセット） -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <!-- メインスタイルシート -->
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <!-- =====================================================================
+       HEADER（ヘッダー）
+       ===================================================================== -->
+        <header class="header" id="top">
+            <div class="header__inner">
+                <!-- 左側：ロゴ＋名前 -->
+                <a href="#" class="header__brand">
+                    <img
+                        src="images/logo.png"
+                        alt="Takahiro Maezaki ロゴ"
+                        class="header__logo"
+                    />
+                    <div class="header__title-group">
+                        <span class="header__name">Takahiro Maezaki</span>
+                        <span class="header__accent-bar" aria-hidden="true">
+                            <i class="bar-terracotta"></i>
+                            <i class="bar-amber"></i>
+                            <i class="bar-olive"></i>
+                        </span>
+                        <span class="header__sub">PORTFOLIO</span>
+                    </div>
+                </a>
+
+                <!-- モバイル用：ハンバーガーメニューボタン（PCでは非表示） -->
+                <button
+                    type="button"
+                    class="hamburger"
+                    id="js-hamburger"
+                    aria-label="メニューを開く"
+                    aria-expanded="false"
+                    aria-controls="js-nav"
+                >
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__label">MENU</span>
+                </button>
+
+                <!-- 右側：ナビゲーション＆SNSアイコン -->
+                <nav class="nav" id="js-nav" aria-label="メインナビゲーション">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#" class="nav__link">TOP</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#about" class="nav__link">ABOUT</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#works" class="nav__link">WORKS</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="skill.html" class="nav__link">SKILL</a>
+                        </li>
+                        <li class="nav__item">
+                            <a
+                                href="mailto:takahiromaezaki72@gmail.com"
+                                class="nav__cta"
+                                >CONTACT</a
+                            >
+                        </li>
+                    </ul>
+
+                    <span class="nav__divider" aria-hidden="true"></span>
+
+                    <!-- SNS・外部リンク（Instagram / X / CrowdWorks / Lancers） -->
+                    <div class="nav__sns">
+                        <a
+                            href="https://www.instagram.com/a_a_j_8?fqnt=MXFnZXp6emFoOHE2Zg%3D%3D&amp;utm_source=qr"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--ig"
+                            aria-label="Instagram"
+                        >
+                            <!-- ピクセル調Instagramアイコン（SVG） -->
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M2 0h8v1h1v1h1v8h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1V0zm0 1v1H1v8h1v1h8v-1h1V2h-1V1H2zm2 2h4v1h1v4H8v1H4V8H3V4h1V3zm1 1v4h2V4H5zm4-2h1v1H9V2z"
+                                />
+                            </svg>
+                            <span class="sns-label">Instagram</span></a
+                        >
+                        <a
+                            href="https://x.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--x"
+                            aria-label="X（旧Twitter）"
+                        >
+                            <!-- ピクセル調Xアイコン（SVG） -->
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M0 0h3v1h1v1h1v1h1v1h1V3h1V2h1V1h1V0h2v1h-1v1h-1v1H9v1H8v1H7v2h1v1h1v1h1v1h1v1h1v1H9v-1H8v-1H7V9H6V8H5v1H4v1H3v1H2v1H0v-1h1v-1h1V9h1V8h1V7h1V5H4V4H3V3H2V2H1V1H0V0z"
+                                />
+                            </svg>
+                            <span class="sns-label">X</span></a
+                        >
+                        <a
+                            href="https://crowdworks.jp/public/employees/5871352?ref=login_header"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--cw"
+                            aria-label="CrowdWorks"
+                        >
+                            <!-- ピクセル調CrowdWorksアイコン（SVG） -->
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M1 3h3v1H2v4h2v1H1V3zm5 0h1v4h1V5h1v2h1V3h1v6H9V8H8v1H6V3z"
+                                />
+                            </svg>
+                            <span class="sns-label"
+                                >クラウド<br />ワークス</span
+                            ></a
+                        >
+                        <a
+                            href="https://www.lancers.jp/profile/takahiromaezaki"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--lancers"
+                            aria-label="Lancers"
+                        >
+                            <!-- ピクセル調Lancersアイコン（SVG） -->
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M2 2h2v6h5v2H2V2zm6 1h2v1H9v1H8V3zm1 2h2v1h-1v1H9V5z"
+                                />
+                            </svg>
+                            <span class="sns-label lancers">ランサーズ</span></a
+                        >
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <!-- =====================================================================
+         HERO（ファーストビュー）
+         ===================================================================== -->
+            <section class="hero">
+                <!-- 3枚自動切り替えスライドショー（5秒間隔） -->
+                <div class="hero__slides" id="js-hero-slides">
+                    <!-- スライド1：メインビジュアル（既存画像） -->
+                    <div class="hero__slide is-active" data-slide="0">
+                        <picture class="hero__picture">
+                            <source
+                                media="(min-width: 768px)"
+                                srcset="images/hero_pc.jpg"
+                            />
+                            <img
+                                src="images/hero_sp.jpg"
+                                alt="夕暮れの森とどんぐりのドット絵メインビジュアル"
+                                class="hero__img"
+                            />
+                        </picture>
+                    </div>
+
+                    <!-- スライド2：横スクロール風ステージ＋盛男ランニングアニメーション -->
+                    <div class="hero__slide hero__slide--sky" data-slide="1">
+                        <!-- PC用ステージ -->
+                        <div
+                            class="hero__stage hero__stage--pc hero__stage--pc2"
+                        >
+                            <img
+                                src="images/hero-pc2.svg"
+                                alt="ドット絵横スクロール風ステージ（PC）"
+                                class="hero__stage-bg"
+                            />
+                            <div
+                                class="hero__morio hero__morio--pc"
+                                aria-hidden="true"
+                            ></div>
+                        </div>
+                        <!-- スマホ用ステージ -->
+                        <div
+                            class="hero__stage hero__stage--sp hero__stage--sp2"
+                        >
+                            <img
+                                src="images/hero-sp2.svg"
+                                alt="ドット絵横スクロール風ステージ（SP）"
+                                class="hero__stage-bg"
+                            />
+                            <div
+                                class="hero__morio hero__morio--sp"
+                                aria-hidden="true"
+                            ></div>
+                        </div>
+                    </div>
+
+                    <!-- スライド3：落ち物パズル風ステージ＋ブロック落下＆90度回転アニメーション -->
+                    <div class="hero__slide hero__slide--puzzle" data-slide="2">
+                        <!-- PC用ステージ -->
+                        <div
+                            class="hero__stage hero__stage--pc hero__stage--pc3"
+                        >
+                            <img
+                                src="images/hero-pc3.svg"
+                                alt="ドット絵パズル風ステージ（PC）"
+                                class="hero__stage-bg"
+                            />
+                            <img
+                                src="images/ブロック.svg"
+                                alt=""
+                                class="hero__block hero__block--pc"
+                                aria-hidden="true"
+                            />
+                        </div>
+                        <!-- スマホ用ステージ -->
+                        <div
+                            class="hero__stage hero__stage--sp hero__stage--sp3"
+                        >
+                            <img
+                                src="images/hero-sp3.svg"
+                                alt="ドット絵パズル風ステージ（SP）"
+                                class="hero__stage-bg"
+                            />
+                            <img
+                                src="images/ブロック.svg"
+                                alt=""
+                                class="hero__block hero__block--sp"
+                                aria-hidden="true"
+                            />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RPG風メッセージウィンドウ（タイプライター演出） -->
+                <div class="hero__caption">
+                    <div class="hero__caption-inner">
+                        <p
+                            class="hero__catch js-typewriter"
+                            data-text="WELCOME TO MY PORTFOLIO"
+                        >
+                            WELCOME TO MY PORTFOLIO
+                        </p>
+                        <p class="hero__sub">
+                            前崎 貴弘 ポートフォリオサイト - Web Design &amp;
+                            Creative
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 下のABOUTセクションへ移動するSCROLLボタン -->
+                <a href="#about" class="hero__scroll">SCROLL</a>
+            </section>
+
+            <!-- =====================================================================
+         ABOUT（自己紹介）
+         ===================================================================== -->
+            <section class="section about" id="about">
+                <div class="container">
+                    <!-- セクション見出し -->
+                    <div class="section-heading js-fade-up">
+                        <h2 class="section-heading__en">ABOUT</h2>
+                        <div class="section-heading__bar" aria-hidden="true">
+                            <i class="bar-terracotta"></i>
+                            <i class="bar-amber"></i>
+                            <i class="bar-olive"></i>
+                        </div>
+                        <p class="section-heading__ja">自己紹介</p>
+                    </div>
+
+                    <!-- 2グリッド枠（スマホは1カラム、PCは横並び2カラム） -->
+                    <div class="about__box js-fade-up">
+                        <!-- 左：ドット絵プロフィール画像 -->
+                        <div class="about__img-wrap">
+                            <img
+                                src="images/about.jpg"
+                                alt="パソコンで作業する前崎貴弘のドット絵イラスト"
+                                class="about__img"
+                            />
+                        </div>
+
+                        <!-- 右：プロフィール文章＋MOREボタン -->
+                        <div class="about__body">
+                            <h3 class="about__name">
+                                前崎 貴弘
+                                <span class="about__name-en"
+                                    >- Takahiro Maezaki</span
+                                >
+                            </h3>
+
+                            <div class="about__divider" aria-hidden="true">
+                                <i class="bar-terracotta"></i>
+                                <i class="bar-amber"></i>
+                                <i class="bar-olive"></i>
+                            </div>
+
+                            <div class="about__text">
+                                <p>
+                                    22歳で大学を卒業後、土木関連会社に約18年間勤務し、現場管理や各種資料・図面作成など幅広い業務に携わりました。
+                                </p>
+                                <p>
+                                    現在はキャリアート大通校にてWebデザインを学びながら、これまでの経験で培った丁寧さと構成力を活かしたポートフォリオを制作し、Webデザイナー・クリエイターを目指して転職活動中です。
+                                </p>
+                            </div>
+
+                            <!-- MOREボタン -->
+                            <div class="about__action">
+                                <a href="skill.html" class="btn-more">
+                                    <span class="btn-more__text">MORE</span>
+                                    <span
+                                        class="btn-more__arrow"
+                                        aria-hidden="true"
+                                        >➡</span
+                                    >
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================================================
+         WORKS（制作実績）
+         ===================================================================== -->
+            <section class="section works" id="works">
+                <div class="container">
+                    <!-- セクション見出し -->
+                    <div class="section-heading js-fade-up">
+                        <h2 class="section-heading__en">WORKS</h2>
+                        <div class="section-heading__bar" aria-hidden="true">
+                            <i class="bar-terracotta"></i>
+                            <i class="bar-amber"></i>
+                            <i class="bar-olive"></i>
+                        </div>
+                        <p class="section-heading__ja">制作実績</p>
+                    </div>
+
+                    <!-- 目次（カテゴリ内リンク） -->
+                    <ul class="works-toc js-fade-up">
+                        <li class="works-toc__item">
+                            <a href="#cat-website" class="works-toc__btn">
+                                <span
+                                    class="works-toc__cursor"
+                                    aria-hidden="true"
+                                    >▶</span
+                                >
+                                <span>WEB SITE</span>
+                                <span class="works-toc__down" aria-hidden="true"
+                                    >▼</span
+                                >
+                            </a>
+                        </li>
+                        <li class="works-toc__item">
+                            <a href="#cat-banner" class="works-toc__btn">
+                                <span
+                                    class="works-toc__cursor"
+                                    aria-hidden="true"
+                                    >▶</span
+                                >
+                                <span>BANNER</span>
+                                <span class="works-toc__down" aria-hidden="true"
+                                    >▼</span
+                                >
+                            </a>
+                        </li>
+                        <li class="works-toc__item">
+                            <a href="#cat-retouch" class="works-toc__btn">
+                                <span
+                                    class="works-toc__cursor"
+                                    aria-hidden="true"
+                                    >▶</span
+                                >
+                                <span>RETOUCH</span>
+                                <span class="works-toc__down" aria-hidden="true"
+                                    >▼</span
+                                >
+                            </a>
+                        </li>
+                        <li class="works-toc__item">
+                            <a href="#cat-database" class="works-toc__btn">
+                                <span
+                                    class="works-toc__cursor"
+                                    aria-hidden="true"
+                                    >▶</span
+                                >
+                                <span>DATABASE</span>
+                                <span class="works-toc__down" aria-hidden="true"
+                                    >▼</span
+                                >
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- 1. WEB SITE（PC：2グリッド / モバイル：1グリッド） -->
+                    <div class="works-category js-fade-up" id="cat-website">
+                        <h3
+                            class="works-category__title works-category__title--terracotta"
+                        >
+                            WEB SITE
+                        </h3>
+                        <div class="works-grid works-grid--2col">
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">WEB SITE</span>
+                                    <h4 class="work-card__title">
+                                        制作実績タイトル 01（Webサイト）
+                                    </h4>
+                                </a>
+                            </article>
+
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">WEB SITE</span>
+                                    <h4 class="work-card__title">
+                                        制作実績タイトル 02（Webサイト）
+                                    </h4>
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- 2. BANNER（PC：3グリッド / モバイル：1グリッド） -->
+                    <div class="works-category js-fade-up" id="cat-banner">
+                        <h3
+                            class="works-category__title works-category__title--amber"
+                        >
+                            BANNER
+                        </h3>
+                        <div class="works-grid works-grid--3col">
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">BANNER</span>
+                                    <h4 class="work-card__title">
+                                        バナー制作実績 01
+                                    </h4>
+                                </a>
+                            </article>
+
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">BANNER</span>
+                                    <h4 class="work-card__title">
+                                        バナー制作実績 02
+                                    </h4>
+                                </a>
+                            </article>
+
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">BANNER</span>
+                                    <h4 class="work-card__title">
+                                        バナー制作実績 03
+                                    </h4>
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- 3. RETOUCH（PC：3グリッド / モバイル：1グリッド） -->
+                    <div class="works-category js-fade-up" id="cat-retouch">
+                        <h3
+                            class="works-category__title works-category__title--terracotta"
+                        >
+                            RETOUCH
+                        </h3>
+                        <div class="works-grid works-grid--3col">
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">RETOUCH</span>
+                                    <h4 class="work-card__title">
+                                        レタッチ制作実績 01
+                                    </h4>
+                                </a>
+                            </article>
+
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">RETOUCH</span>
+                                    <h4 class="work-card__title">
+                                        レタッチ制作実績 02
+                                    </h4>
+                                </a>
+                            </article>
+
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">RETOUCH</span>
+                                    <h4 class="work-card__title">
+                                        レタッチ制作実績 03
+                                    </h4>
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- 4. DATABASE（PC：2グリッド / モバイル：1グリッド） -->
+                    <div class="works-category js-fade-up" id="cat-database">
+                        <h3
+                            class="works-category__title works-category__title--amber"
+                        >
+                            DATABASE
+                        </h3>
+                        <div class="works-grid works-grid--2col">
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">DATABASE</span>
+                                    <h4 class="work-card__title">
+                                        データベース構築実績 01
+                                    </h4>
+                                </a>
+                            </article>
+
+                            <article class="work-card">
+                                <a href="#" class="work-card__link">
+                                    <div class="work-card__thumb">
+                                        <span class="work-card__no-image"
+                                            >NO IMAGE</span
+                                        >
+                                    </div>
+                                    <span class="work-card__tag">DATABASE</span>
+                                    <h4 class="work-card__title">
+                                        データベース構築実績 02
+                                    </h4>
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- =====================================================================
+       FOOTER（フッター）
+       ===================================================================== -->
+        <footer class="footer">
+            <div class="footer__inner">
+                <div class="footer__top">
+                    <!-- 左側：ロゴ＋名前 -->
+                    <a href="#" class="footer__brand">
+                        <div class="footer__logo-box">
+                            <img
+                                src="images/logo.png"
+                                alt="Takahiro Maezaki ロゴ"
+                                class="footer__logo"
+                            />
+                        </div>
+                        <div class="footer__title-group">
+                            <span class="footer__name">Takahiro Maezaki</span>
+                            <span class="footer__sub">PORTFOLIO</span>
+                        </div>
+                    </a>
+
+                    <!-- 右側：フッターナビ＆SNS -->
+                    <div class="footer__nav-group">
+                        <ul class="footer__nav">
+                            <li>
+                                <a href="#" class="footer__link">TOP</a>
+                            </li>
+                            <li>
+                                <a href="#about" class="footer__link">ABOUT</a>
+                            </li>
+                            <li>
+                                <a href="#works" class="footer__link">WORKS</a>
+                            </li>
+                            <li>
+                                <a href="skill.html" class="footer__link"
+                                    >SKILL</a
+                                >
+                            </li>
+                        </ul>
+
+                        <div class="footer__actions">
+                            <a href="contact.html" class="footer__cta"
+                                >CONTACT</a
+                            >
+                            <div class="footer__sns">
+                                <a
+                                    href="https://www.instagram.com/a_a_j_8?fqnt=MXFnZXp6emFoOHE2Zg%3D%3D&amp;utm_source=qr"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn"
+                                    aria-label="Instagram"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M2 0h8v1h1v1h1v8h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1V0zm0 1v1H1v8h1v1h8v-1h1V2h-1V1H2zm2 2h4v1h1v4H8v1H4V8H3V4h1V3zm1 1v4h2V4H5zm4-2h1v1H9V2z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label">Instagram</span></a
+                                >
+                                <a
+                                    href="https://x.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn"
+                                    aria-label="X（旧Twitter）"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M0 0h3v1h1v1h1v1h1v1h1V3h1V2h1V1h1V0h2v1h-1v1h-1v1H9v1H8v1H7v2h1v1h1v1h1v1h1v1h1v1H9v-1H8v-1H7V9H6V8H5v1H4v1H3v1H2v1H0v-1h1v-1h1V9h1V8h1V7h1V5H4V4H3V3H2V2H1V1H0V0z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label">X</span></a
+                                >
+                                <a
+                                    href="https://crowdworks.jp/public/employees/5871352?ref=login_header"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn footer__sns-btn--cw"
+                                    aria-label="CrowdWorks"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M1 3h3v1H2v4h2v1H1V3zm5 0h1v4h1V5h1v2h1V3h1v6H9V8H8v1H6V3z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label"
+                                        >クラウド<br />ワークス</span
+                                    ></a
+                                >
+                                <a
+                                    href="https://www.lancers.jp/profile/takahiromaezaki"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn footer__sns-btn--lancers"
+                                    aria-label="Lancers"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M2 2h2v6h5v2H2V2zm6 1h2v1H9v1H8V3zm1 2h2v1h-1v1H9V5z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label lancers"
+                                        >ランサーズ</span
+                                    ></a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- コピーライト -->
+                <div class="footer__bottom">
+                    <p class="footer__copy">&copy;2026 Takahiro Maezaki</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JavaScript（ハンバーガー開閉・スムーススクロール・簡単アニメーション） -->
+        <script src="js/main.js"></script>
+    </body>
+</html>

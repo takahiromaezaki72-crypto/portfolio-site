@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ABOUT &amp; SKILL | Takahiro Maezaki PORTFOLIO</title>
+        <meta
+            name="description"
+            content="前崎 貴弘（Takahiro Maezaki）のスキル・使用ツール・これまでの経歴（SKILL & CAREER）紹介ページです。"
+        />
+
+        <!-- Google Fonts：レトロゲーム風ドットフォント「DotGothic16」と読みやすい「Noto Sans JP」 -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- リセットCSS -->
+        <link rel="stylesheet" href="css/reset.css" />
+        <!-- メインスタイルシート（トップページと共通） -->
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <!-- =====================================================================
+       HEADER（ヘッダー：トップページと共通）
+       ===================================================================== -->
+        <header class="header" id="top">
+            <div class="header__inner">
+                <!-- 左側：ロゴ＋名前（クリックでトップページへ戻る） -->
+                <a href="index.html" class="header__brand">
+                    <img
+                        src="images/logo.png"
+                        alt="Takahiro Maezaki ロゴ"
+                        class="header__logo"
+                    />
+                    <div class="header__title-group">
+                        <span class="header__name">Takahiro Maezaki</span>
+                        <span class="header__accent-bar" aria-hidden="true">
+                            <i class="bar-terracotta"></i>
+                            <i class="bar-amber"></i>
+                            <i class="bar-olive"></i>
+                        </span>
+                        <span class="header__sub">PORTFOLIO</span>
+                    </div>
+                </a>
+
+                <!-- モバイル用：ハンバーガーメニューボタン（PCでは非表示） -->
+                <button
+                    type="button"
+                    class="hamburger"
+                    id="js-hamburger"
+                    aria-label="メニューを開く"
+                    aria-expanded="false"
+                    aria-controls="js-nav"
+                >
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__line"></span>
+                    <span class="hamburger__label">MENU</span>
+                </button>
+
+                <!-- 右側：ナビゲーション＆SNSアイコン -->
+                <nav class="nav" id="js-nav" aria-label="メインナビゲーション">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="index.html" class="nav__link">TOP</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="index.html#about" class="nav__link"
+                                >ABOUT</a
+                            >
+                        </li>
+                        <li class="nav__item">
+                            <a href="index.html#works" class="nav__link"
+                                >WORKS</a
+                            >
+                        </li>
+                        <li class="nav__item">
+                            <a href="skill.html" class="nav__link is-current"
+                                >SKILL</a
+                            >
+                        </li>
+                        <li class="nav__item">
+                            <a
+                                href="mailto:takahiromaezaki72@gmail.com"
+                                class="nav__cta"
+                                >CONTACT</a
+                            >
+                        </li>
+                    </ul>
+
+                    <span class="nav__divider" aria-hidden="true"></span>
+
+                    <!-- SNS・外部リンク（Instagram / X / CrowdWorks / Lancers） -->
+                    <div class="nav__sns">
+                        <a
+                            href="https://www.instagram.com/a_a_j_8?fqnt=MXFnZXp6emFoOHE2Zg%3D%3D&amp;utm_source=qr"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--ig"
+                            aria-label="Instagram"
+                        >
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M2 0h8v1h1v1h1v8h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1V0zm0 1v1H1v8h1v1h8v-1h1V2h-1V1H2zm2 2h4v1h1v4H8v1H4V8H3V4h1V3zm1 1v4h2V4H5zm4-2h1v1H9V2z"
+                                />
+                            </svg>
+                            <span class="sns-label">Instagram</span></a
+                        >
+                        <a
+                            href="https://x.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--x"
+                            aria-label="X（旧Twitter）"
+                        >
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M0 0h3v1h1v1h1v1h1v1h1V3h1V2h1V1h1V0h2v1h-1v1h-1v1H9v1H8v1H7v2h1v1h1v1h1v1h1v1h1v1H9v-1H8v-1H7V9H6V8H5v1H4v1H3v1H2v1H0v-1h1v-1h1V9h1V8h1V7h1V5H4V4H3V3H2V2H1V1H0V0z"
+                                />
+                            </svg>
+                            <span class="sns-label">X</span></a
+                        >
+                        <a
+                            href="https://crowdworks.jp/public/employees/5871352?ref=login_header"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--cw"
+                            aria-label="CrowdWorks"
+                        >
+                            <!-- ピクセル調CrowdWorksアイコン（SVG） -->
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M1 3h3v1H2v4h2v1H1V3zm5 0h1v4h1V5h1v2h1V3h1v6H9V8H8v1H6V3z"
+                                />
+                            </svg>
+                            <span class="sns-label"
+                                >クラウド<br />ワークス</span
+                            ></a
+                        >
+                        <a
+                            href="https://www.lancers.jp/profile/takahiromaezaki"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="sns-btn sns-btn--lancers"
+                            aria-label="Lancers"
+                        >
+                            <!-- ピクセル調Lancersアイコン（SVG） -->
+                            <svg
+                                width="22"
+                                height="22"
+                                viewBox="0 0 12 12"
+                                fill="currentColor"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M2 2h2v6h5v2H2V2zm6 1h2v1H9v1H8V3zm1 2h2v1h-1v1H9V5z"
+                                />
+                            </svg>
+                            <span class="sns-label">ランサーズ</span></a
+                        >
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <!-- =====================================================================
+         PAGE BANNER（下層ページタイトル＆ページ内ジャンプボタン）
+         ===================================================================== -->
+            <section class="page-banner">
+                <div class="container">
+                    <!-- パンくずリスト -->
+                    <nav class="breadcrumb" aria-label="パンくずリスト">
+                        <a href="index.html" class="breadcrumb__link">TOP</a>
+                        <span class="breadcrumb__sep" aria-hidden="true"
+                            >&gt;</span
+                        >
+                        <span class="breadcrumb__current"
+                            >ABOUT (SKILL &amp; CAREER)</span
+                        >
+                    </nav>
+
+                    <!-- ページ見出し -->
+                    <div class="section-heading page-banner__heading">
+                        <h1 class="section-heading__en">ABOUT &amp; SKILL</h1>
+                        <div class="section-heading__bar" aria-hidden="true">
+                            <i class="bar-terracotta"></i>
+                            <i class="bar-amber"></i>
+                            <i class="bar-olive"></i>
+                        </div>
+                        <p class="section-heading__ja">
+                            私について・スキルと経歴
+                        </p>
+                    </div>
+
+                    <!-- ページ内リンク（SKILL / CAREER / TOPへ戻る） -->
+                    <ul class="sub-nav">
+                        <li class="sub-nav__item">
+                            <a href="#skill" class="sub-nav__btn">
+                                <span class="sub-nav__cursor" aria-hidden="true"
+                                    >▶</span
+                                >
+                                <span>SKILL</span>
+                                <span class="sub-nav__down" aria-hidden="true"
+                                    >▼</span
+                                >
+                            </a>
+                        </li>
+                        <li class="sub-nav__item">
+                            <a href="#career" class="sub-nav__btn">
+                                <span class="sub-nav__cursor" aria-hidden="true"
+                                    >▶</span
+                                >
+                                <span>CAREER</span>
+                                <span class="sub-nav__down" aria-hidden="true"
+                                    >▼</span
+                                >
+                            </a>
+                        </li>
+                        <li class="sub-nav__item sub-nav__item--back">
+                            <a
+                                href="index.html"
+                                class="sub-nav__btn sub-nav__btn--back"
+                            >
+                                <span>← BACK TO TOP PAGE</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- =====================================================================
+         SKILL（できること・使用ソフト・言語）
+         ===================================================================== -->
+            <section class="section skill-section" id="skill">
+                <div class="container">
+                    <div class="section-heading js-fade-up">
+                        <h2 class="section-heading__en">SKILL</h2>
+                        <div class="section-heading__bar" aria-hidden="true">
+                            <i class="bar-terracotta"></i>
+                            <i class="bar-amber"></i>
+                            <i class="bar-olive"></i>
+                        </div>
+                        <p class="section-heading__ja">
+                            できること・使用ツール
+                        </p>
+                    </div>
+
+                    <!-- 1. 3つの柱（デザイン・コーディング・イラスト） -->
+                    <div class="skill-core-grid js-fade-up">
+                        <!-- カード1：デザイン -->
+                        <article class="skill-core-card">
+                            <div
+                                class="skill-core-card__icon"
+                                aria-hidden="true"
+                            >
+                                <!-- ピクセル調ペンアイコン（SVG） -->
+                                <svg
+                                    width="32"
+                                    height="32"
+                                    viewBox="0 0 12 12"
+                                    fill="currentColor"
+                                >
+                                    <path
+                                        d="M8 0h3v1h1v3h-1v1h-1v1H9v1H8v1H7v1H6v1H5v1H3v1H0V9h1V7h1V6h1V5h1V4h1V3h1V2h1V1h1V0zm1 2v1H8v1H7v1H6v1H5v1H4v1H3v1H2v1h1V9h1V8h1V7h1V6h1V5h1V4h1V3h1V2H9z"
+                                    />
+                                </svg>
+                            </div>
+                            <h3 class="skill-core-card__title">デザイン</h3>
+                            <p class="skill-core-card__sub">できます。</p>
+                            <p class="skill-core-card__text">
+                                日頃から書籍やギャラリーサイトから知識をつけトレンドを掴み、ベストなデザインができるように努めています。
+                            </p>
+                        </article>
+
+                        <!-- カード2：コーディング -->
+                        <article class="skill-core-card">
+                            <div
+                                class="skill-core-card__icon"
+                                aria-hidden="true"
+                            >
+                                <!-- ピクセル調コード括弧アイコン（SVG） -->
+                                <svg
+                                    width="32"
+                                    height="32"
+                                    viewBox="0 0 12 12"
+                                    fill="currentColor"
+                                >
+                                    <path
+                                        d="M7 1h1v2H7v2H6v2H5v2H4v2H3V9h1V7h1V5h1V3h1V1zM3 3h1v1H3v1H2v2h1v1h1v1H2V8H1V7H0V5h1V4h1V3h1zm5 0h2v1h1v1h1v2h-1v1h-1v1H8V8h1V7h1V5H9V4H8V3z"
+                                    />
+                                </svg>
+                            </div>
+                            <h3 class="skill-core-card__title">コーディング</h3>
+                            <p class="skill-core-card__sub">できます。</p>
+                            <p class="skill-core-card__text">
+                                タグの持つ意味を理解して使用し、デザインを正しく表現します。jQueryやJavaScriptを使ってサイトに動きをつけることも可能です。
+                            </p>
+                        </article>
+
+                        <!-- カード3：イラスト -->
+                        <article class="skill-core-card">
+                            <div
+                                class="skill-core-card__icon"
+                                aria-hidden="true"
+                            >
+                                <!-- ピクセル調スターアイコン（SVG） -->
+                                <svg
+                                    width="32"
+                                    height="32"
+                                    viewBox="0 0 12 12"
+                                    fill="currentColor"
+                                >
+                                    <path
+                                        d="M5 0h2v3h1v1h4v2H9v1H8v1h1v3H7v-1H5v1H3V8h1V7H3V6H0V4h4V3h1V0z"
+                                    />
+                                </svg>
+                            </div>
+                            <h3 class="skill-core-card__title">イラスト</h3>
+                            <p class="skill-core-card__sub">描けます。</p>
+                            <p class="skill-core-card__text">
+                                ドット調のアイコンやバナー用のワンポイント素材など、サイトの世界観に合わせたイラスト作成ができます。
+                            </p>
+                        </article>
+                    </div>
+
+                    <!-- 2. 使用ソフト・言語（RPGステータスウィンドウ枠） -->
+                    <div class="skill-window js-fade-up">
+                        <div class="skill-window__header">
+                            <span
+                                class="skill-window__dot skill-window__dot--amber"
+                                aria-hidden="true"
+                            ></span>
+                            <h3 class="skill-window__title">
+                                使用ソフト・言語
+                            </h3>
+                        </div>
+
+                        <div class="skill-window__body">
+                            <div class="tool-grid">
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">Illustrator</h4>
+                                    <p class="tool-item__desc">
+                                        基本的な操作は一通り可能です。バナー、イラスト、名刺、ロゴ等の作成などができます。
+                                    </p>
+                                </div>
+
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">Photoshop</h4>
+                                    <p class="tool-item__desc">
+                                        画像の色調補正や肌の補正、不要物の削除等のレタッチ作業や、バナーの作成ができます。
+                                    </p>
+                                </div>
+
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">HTML</h4>
+                                    <p class="tool-item__desc">
+                                        基本的なコーディングが可能です。エディタはVisual
+                                        Studio Codeを使用しています。
+                                    </p>
+                                </div>
+
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">CSS</h4>
+                                    <p class="tool-item__desc">
+                                        レスポンシブ対応を含めて、基本的な操作やアニメーションの使用が可能です。
+                                    </p>
+                                </div>
+
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">
+                                        jQuery・JavaScript
+                                    </h4>
+                                    <p class="tool-item__desc">
+                                        フェードインなどの効果や、ハンバーガーメニュー等の動きをつける操作が可能です。
+                                    </p>
+                                </div>
+
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">WordPress</h4>
+                                    <p class="tool-item__desc">
+                                        今後、勉強していく予定です。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. 実務経験があるソフト・言語（RPGステータスウィンドウ枠） -->
+                    <div class="skill-window js-fade-up">
+                        <div class="skill-window__header">
+                            <span
+                                class="skill-window__dot skill-window__dot--terracotta"
+                                aria-hidden="true"
+                            ></span>
+                            <h3 class="skill-window__title">
+                                実務経験があるソフト・言語
+                            </h3>
+                        </div>
+
+                        <div class="skill-window__body">
+                            <div class="tool-grid">
+                                <div class="tool-item tool-item--work">
+                                    <h4 class="tool-item__name">Excel</h4>
+                                    <p class="tool-item__desc">
+                                        基本的な操作に加えて、関数やマクロを使用したデータ集計・効率化ツールの作成が可能です。
+                                    </p>
+                                </div>
+
+                                <div class="tool-item tool-item--work">
+                                    <h4 class="tool-item__name">Word</h4>
+                                    <p class="tool-item__desc">
+                                        ビジネス文書の作成やレイアウト調整、印刷設定など基本的な操作が可能です。
+                                    </p>
+                                </div>
+
+                                <div class="tool-item tool-item--work">
+                                    <h4 class="tool-item__name">PowerPoint</h4>
+                                    <p class="tool-item__desc">
+                                        提案資料やプレゼン資料の作成、図解レイアウトなど基本的な操作が可能です。
+                                    </p>
+                                </div>
+
+                                <div class="tool-item tool-item--work">
+                                    <h4 class="tool-item__name">
+                                        CAD / 積算ソフト
+                                    </h4>
+                                    <p class="tool-item__desc">
+                                        土木関連会社での実務経験があり、図面作成や数量・コスト計算などの業務に対応可能です。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 4. 保有資格（RPGステータスウィンドウ枠） -->
+                    <div class="skill-window js-fade-up">
+                        <div class="skill-window__header">
+                            <span
+                                class="skill-window__dot skill-window__dot--amber"
+                                aria-hidden="true"
+                            ></span>
+                            <h3 class="skill-window__title">保有資格</h3>
+                        </div>
+
+                        <div class="skill-window__body">
+                            <div class="tool-grid">
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">測量士補</h4>
+                                    <p class="tool-item__desc">
+                                        2009年2月<br />
+                                        ・測量業者に従事して測量を行うために必要となる国家資格<br />
+                                        ・大学の卒業に伴い、取得条件を満たしたため取得した
+                                    </p>
+                                </div>
+
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">
+                                        ボイラー技士
+                                    </h4>
+                                    <p class="tool-item__desc">
+                                        2012年11月<br />
+                                        ・ビルや工場などで使われるボイラーを安全に運転・管理するための国家資格<br />
+                                        ・職業訓練校の受講時に就職に向けて資格取得をするに至った
+                                    </p>
+                                </div>
+
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">
+                                        下水道第２種技術検定
+                                    </h4>
+                                    <p class="tool-item__desc">
+                                        2016年12月<br />
+                                        ・下水道の実施設計及び設置・改築の工事の監督管理を行うために必要な技術を判定する試験<br />
+                                        ・下水道設計業務を行う上で必要性を感じたため取得するに至った
+                                    </p>
+                                </div>
+
+                                <div class="tool-item">
+                                    <h4 class="tool-item__name">
+                                        １級土木施工管理技士
+                                    </h4>
+                                    <p class="tool-item__desc">
+                                        2017年2月<br />
+                                        ・河川や道路、橋梁などの大規模な土木工事において、施工計画の作成や工程・品質・安全管理などを担う国家資格<br />
+                                        ・業務の履行にあたり管理技術者となるために資格取得をするに至った
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================================================
+         CAREER（これまでの経歴・タイムライン）
+         ===================================================================== -->
+            <section class="section career-section" id="career">
+                <div class="container">
+                    <div class="section-heading js-fade-up">
+                        <h2 class="section-heading__en">CAREER</h2>
+                        <div class="section-heading__bar" aria-hidden="true">
+                            <i class="bar-terracotta"></i>
+                            <i class="bar-amber"></i>
+                            <i class="bar-olive"></i>
+                        </div>
+                        <p class="section-heading__ja">これまでの経歴</p>
+                    </div>
+
+                    <!-- 経歴タイムライン -->
+                    <ol class="timeline">
+                        <li class="timeline__item js-fade-up">
+                            <div class="timeline__date">2004.3</div>
+                            <div class="timeline__card">
+                                <h3 class="timeline__title">
+                                    北海道札幌篠路高等学校 普通科 卒業<br />
+                                    <small
+                                        >（現：北海道札幌英藍高等学校）</small
+                                    >
+                                </h3>
+                                <p class="timeline__text">
+                                    高校時代は空手道部の活動に打ち込み、基礎体力や仲間と協力する姿勢を身につけました。<br />
+                                    高校2年生の冬には、団体戦組手で全国大会に出場しました。
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="timeline__item js-fade-up">
+                            <div class="timeline__date">2008.3</div>
+                            <div class="timeline__card">
+                                <h3 class="timeline__title">
+                                    北海道工業大学大学 工学部 社会基盤工学科
+                                    卒業<br />
+                                    <small>（現：北海道科学大学）</small>
+                                </h3>
+                                <p class="timeline__text">
+                                    大学では水理学について専門的に学び、卒業研究では海岸に設置する消波ブロックの消波効果を模型実験で研究いたしました。
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="timeline__item js-fade-up">
+                            <div class="timeline__date">2008.4</div>
+                            <div class="timeline__card">
+                                <h3 class="timeline__title">
+                                    土木関連会社に入社
+                                </h3>
+                                <p class="timeline__text">
+                                    約18年間勤務し、主に現場管理や図面作成、数量・積算業務など幅広い実務を担当しました。
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="timeline__item js-fade-up">
+                            <div class="timeline__date">2026.9</div>
+                            <div class="timeline__card">
+                                <h3 class="timeline__title">
+                                    キャリアート大通校 Webデザイン科 入校
+                                </h3>
+                                <p class="timeline__text">
+                                    Webデザイン・HTML/CSS・Illustrator・Photoshopなどを体系的に学び、自主制作に取り組んでいます。
+                                </p>
+                            </div>
+                        </li>
+
+                        <li
+                            class="timeline__item timeline__item--current js-fade-up"
+                        >
+                            <div class="timeline__date">現在</div>
+                            <div class="timeline__card">
+                                <h3 class="timeline__title">
+                                    Webデザイナー・クリエイターとして転職活動中
+                                </h3>
+                                <p class="timeline__text">
+                                    これまでの実務経験とWebデザインスキルを掛け合わせ、丁寧で分かりやすい制作ができる人材を目指しています。
+                                </p>
+                            </div>
+                        </li>
+                    </ol>
+
+                    <!-- ページ下部：トップページへ戻るボタン -->
+                    <div class="skill-bottom-action js-fade-up">
+                        <a href="index.html" class="btn-more">
+                            <span class="btn-more__arrow" aria-hidden="true"
+                                >⬅</span
+                            >
+                            <span class="btn-more__text">BACK TO TOP</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- =====================================================================
+       FOOTER（フッター：トップページと共通）
+       ===================================================================== -->
+        <footer class="footer">
+            <div class="footer__inner">
+                <div class="footer__top">
+                    <!-- 左側：ロゴ＋名前 -->
+                    <a href="index.html" class="footer__brand">
+                        <div class="footer__logo-box">
+                            <img
+                                src="images/logo.png"
+                                alt="Takahiro Maezaki ロゴ"
+                                class="footer__logo"
+                            />
+                        </div>
+                        <div class="footer__title-group">
+                            <span class="footer__name">Takahiro Maezaki</span>
+                            <span class="footer__sub">PORTFOLIO</span>
+                        </div>
+                    </a>
+
+                    <!-- 右側：フッターナビ＆SNS -->
+                    <div class="footer__nav-group">
+                        <ul class="footer__nav">
+                            <li>
+                                <a href="index.html" class="footer__link"
+                                    >TOP</a
+                                >
+                            </li>
+                            <li>
+                                <a href="index.html#about" class="footer__link"
+                                    >ABOUT</a
+                                >
+                            </li>
+                            <li>
+                                <a href="index.html#works" class="footer__link"
+                                    >WORKS</a
+                                >
+                            </li>
+                            <li>
+                                <a href="skill.html" class="footer__link"
+                                    >SKILL</a
+                                >
+                            </li>
+                        </ul>
+
+                        <div class="footer__actions">
+                            <a href="contact.html" class="footer__cta"
+                                >CONTACT</a
+                            >
+                            <div class="footer__sns">
+                                <a
+                                    href="https://www.instagram.com/a_a_j_8?fqnt=MXFnZXp6emFoOHE2Zg%3D%3D&amp;utm_source=qr"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn"
+                                    aria-label="Instagram"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M2 0h8v1h1v1h1v8h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1V0zm0 1v1H1v8h1v1h8v-1h1V2h-1V1H2zm2 2h4v1h1v4H8v1H4V8H3V4h1V3zm1 1v4h2V4H5zm4-2h1v1H9V2z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label">Instagram</span></a
+                                >
+                                <a
+                                    href="https://x.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn"
+                                    aria-label="X（旧Twitter）"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M0 0h3v1h1v1h1v1h1v1h1V3h1V2h1V1h1V0h2v1h-1v1h-1v1H9v1H8v1H7v2h1v1h1v1h1v1h1v1h1v1H9v-1H8v-1H7V9H6V8H5v1H4v1H3v1H2v1H0v-1h1v-1h1V9h1V8h1V7h1V5H4V4H3V3H2V2H1V1H0V0z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label">X</span></a
+                                >
+                                <a
+                                    href="https://crowdworks.jp/public/employees/5871352?ref=login_header"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn footer__sns-btn--cw"
+                                    aria-label="CrowdWorks"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M1 3h3v1H2v4h2v1H1V3zm5 0h1v4h1V5h1v2h1V3h1v6H9V8H8v1H6V3z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label"
+                                        >クラウド<br />ワークス</span
+                                    ></a
+                                >
+                                <a
+                                    href="https://www.lancers.jp/profile/takahiromaezaki"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="footer__sns-btn footer__sns-btn--lancers"
+                                    aria-label="Lancers"
+                                >
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 12 12"
+                                        fill="currentColor"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M2 2h2v6h5v2H2V2zm6 1h2v1H9v1H8V3zm1 2h2v1h-1v1H9V5z"
+                                        />
+                                    </svg>
+                                    <span class="sns-label">ランサーズ</span></a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- コピーライト -->
+                <div class="footer__bottom">
+                    <p class="footer__copy">&copy;2026 Takahiro Maezaki</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JavaScript（ハンバーガー開閉・スクロールフェード演出を共通利用） -->
+        <script src="js/main.js"></script>
+    </body>
+</html>
