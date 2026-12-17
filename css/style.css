@@ -43,14 +43,11 @@ body {
     padding: 0 20px;
 }
 
-#cat-website {
-    scroll-margin: 72px;
-}
-
+#cat-website,
 #cat-banner,
 #cat-retouch,
 #cat-database {
-    scroll-margin: 90px;
+    scroll-margin: 82px;
 }
 
 @media (min-width: 768px) {
@@ -58,10 +55,7 @@ body {
         padding: 0 40px;
     }
 
-    #cat-website {
-        scroll-margin: 120px;
-    }
-
+    #cat-website,
     #cat-banner,
     #cat-retouch,
     #cat-database {
@@ -692,9 +686,19 @@ body {
     padding: 72px 0;
 }
 
+.about,
+.works {
+    scroll-margin-top: 20px;
+}
+
 @media (min-width: 768px) {
     .section {
         padding: 100px 0;
+    }
+
+    .about,
+    .works {
+        scroll-margin-top: 30px;
     }
 }
 
@@ -1023,7 +1027,7 @@ body {
 }
 
 /* PC版：2グリッド（WEB SITE / DATABASE） */
-.ajiwai{
+.ajiwai {
     object-position: top;
 }
 
@@ -1295,7 +1299,7 @@ body {
 /* スクロール時のふわっと表示 */
 .js-fade-up {
     opacity: 0;
-    transform: translateY(18px);
+    transform: translateX(-24px);
     transition:
         opacity 0.4s steps(4),
         transform 0.4s steps(4);
@@ -1303,7 +1307,7 @@ body {
 
 .js-fade-up.is-visible {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateX(0);
 }
 
 /* ==========================================================================
