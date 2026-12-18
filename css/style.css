@@ -50,6 +50,11 @@ body {
     scroll-margin: 82px;
 }
 
+/* 画像が入っているカードは、破線フレームを非表示にする */
+.work-card__thumb:has(img)::before {
+    display: none;
+}
+
 @media (min-width: 768px) {
     .container {
         padding: 0 40px;
@@ -60,6 +65,11 @@ body {
     #cat-retouch,
     #cat-database {
         scroll-margin: 120px;
+    }
+
+    /* 画像が入っているカードは、破線フレームを非表示にする */
+    .work-card__thumb:has(img)::before {
+        display: none;
     }
 }
 
